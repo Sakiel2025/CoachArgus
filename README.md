@@ -19,8 +19,6 @@ CoachArgus 是我们团队共同开发的 [GoalScope 足球视频分析系统](h
 
 共享系统由 GoalScope 团队共同开发。原项目及其公开记录见 [EVANDRAUGHT/football-game](https://github.com/EVANDRAUGHT/football-game)。
 
-本仓库发布源码。AI 对话集成、模型文件、历史数据库、视频和缓存均已移除。仓库目前未添加统一许可证。
-
 ## 本地运行
 
 使用 Python 3.9 或 3.10。建议在虚拟环境中执行以下命令：
